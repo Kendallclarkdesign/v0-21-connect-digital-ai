@@ -12,6 +12,27 @@ export default function Home() {
       <Navbar />
 
       <section id="hero" className="relative min-h-screen flex items-center justify-center pt-20 bg-background">
+        <div className="absolute top-32 left-6 md:left-12 flex flex-col gap-4">
+          <a
+            href="https://www.linkedin.com/company/21-connect-digital/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-10 h-10 rounded-full bg-muted-foreground/10 hover:bg-primary/20 flex items-center justify-center transition-all duration-300 group"
+            aria-label="LinkedIn"
+          >
+            <Linkedin className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
+          </a>
+          <a
+            href="https://www.facebook.com/21connectdigtial"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-10 h-10 rounded-full bg-muted-foreground/10 hover:bg-primary/20 flex items-center justify-center transition-all duration-300 group"
+            aria-label="Facebook"
+          >
+            <Facebook className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
+          </a>
+        </div>
+
         <div className="max-w-5xl mx-auto px-6 py-32 text-center">
           <p className="text-sm uppercase tracking-widest text-muted-foreground mb-8 font-medium">Digital Agency</p>
           <h1 className="text-6xl md:text-7xl lg:text-8xl font-serif font-semibold text-foreground mb-8 text-balance leading-[0.95] tracking-tight">

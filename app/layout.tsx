@@ -1,64 +1,78 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { GeistSans } from "geist/font/sans"
-import { GeistMono } from "geist/font/mono"
+import { Geist, Geist_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Suspense } from "react"
 import Script from "next/script"
 import "./globals.css"
 
-export const metadata: Metadata = {
-  title: "21 Connect Digital | NYC Web Design, AI Solutions & SEO for Small Businesses & Startups",
+const geistSans = Geist({
+  subsets: ["latin"],
+  variable: "--font-geist-sans",
+})
+
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  variable: "--font-geist-mono",
+})
+
+export const metadata = {
+  title:
+    "21 Connect Digital | Web Design, SEO & AI Automation for Local Businesses in NYC, Bucks County, Hunterdon, LA & OC",
   description:
-    "An NYC-based digital agency helping small businesses and startups grow with modern web design, AI integration, SEO, and digital strategy.",
+    "21 Connect Digital builds modern websites, AI automations, and SEO systems for small businesses in NYC, Westchester, Bucks County, Hunterdon County, Los Angeles & Orange County. Boost leads, conversions, and Google rankings.",
   keywords: [
-    "NYC digital agency",
-    "web design for small businesses",
-    "startup web development",
-    "AI business solutions",
-    "SEO services",
-    "NYC web agency",
-    "AI chatbot integration",
-    "digital marketing",
-    "website maintenance",
-    "branding and UX design",
+    "web design NYC",
+    "local SEO NYC",
+    "plumbing SEO",
+    "HVAC marketing",
+    "AI business tools",
     "Bucks County web design",
     "Hunterdon County SEO",
-    "Orange County CA web design",
-    "Los Angeles digital agency",
-    "Westchester NY web design",
-    "contractor marketing",
-    "HVAC web design",
-    "plumbing website design",
-    "local business SEO",
-    "21 Connect Digital",
+    "Westchester County SEO",
+    "Los Angeles web design",
+    "Orange County SEO",
+    "small business websites",
+    "AI chatbots for business",
+    "conversion rate optimization",
+    "Google Business optimization",
   ],
+  robots: {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
-    title: "21 Connect Digital | Web Design, AI Solutions & SEO",
+    title:
+      "21 Connect Digital | Modern Websites, SEO & AI Solutions for Local Service Businesses",
     description:
-      "We help startups and small businesses grow with modern websites, AI automation, and SEO — built and managed by a trusted NYC-based agency.",
+      "We help service businesses grow with modern web design, AI automation, and SEO. Serving NYC, Westchester, Bucks County, Hunterdon County, Los Angeles & Orange County.",
     url: "https://www.21connectdigital.agency",
     siteName: "21 Connect Digital",
     type: "website",
     locale: "en_US",
     images: [
       {
-        url: "https://www.21connectdigital.agency/og-image.jpg",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "21 Connect Digital Agency",
+        alt: "21 Connect Digital – Web Design & SEO Agency",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "21 Connect Digital | Web Design, AI & SEO for Small Businesses",
+    title:
+      "21 Connect Digital | Web Design, AI Solutions & SEO for Local Service Companies",
     description:
-      "NYC-based agency providing web design, AI integration, and SEO services for startups and small businesses.",
-    images: ["https://www.21connectdigital.agency/og-image.jpg"],
-  },
-  icons: {
-    icon: "/favicon.ico",
+      "Specializing in service-based websites, AI automation, and SEO for Plumbing, HVAC & local businesses in NYC, PA, NJ & California.",
+    images: ["/og-image.jpg"],
   },
     generator: 'v0.app'
 }
@@ -100,19 +114,18 @@ export default function RootLayout({
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDRT0L20ML"></script>
-<script
-  dangerouslySetInnerHTML={{
-    __html: `
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-TDRT0L20ML', { send_page_view: true });
-    `,
-  }}
-/>
-
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-TDRT0L20ML', { send_page_view: true });
+            `,
+          }}
+        />
       </head>
-      <body className={`${GeistSans.variable} ${GeistMono.variable} antialiased`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-TDRT0L20ML" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
