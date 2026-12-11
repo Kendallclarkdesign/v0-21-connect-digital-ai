@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Globe, Palette, Search, Code, Smartphone, BarChart, Zap, Users, Award, Brain, TrendingUp, Linkedin, Facebook } from 'lucide-react'
+import { Globe, Palette, Search, Code, Smartphone, BarChart, Zap, Users, Award, Target, Megaphone, Check, Linkedin, Facebook } from 'lucide-react'
 import { Navbar } from "@/components/navbar"
 import { TestimonialSlider } from "@/components/testimonial-slider"
 import { ContactForm } from "@/components/contact-form"
@@ -219,12 +219,11 @@ export default function Home() {
             <Card className="border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg rounded-3xl bg-card">
               <CardContent className="pt-10 pb-10 px-8 space-y-4">
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                  <Brain className="w-6 h-6 text-primary" />
+                  <Target className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-serif font-semibold text-foreground">AI Business Solutions</h3>
+                <h3 className="text-xl font-serif font-semibold text-foreground">Meta Ad Creative</h3>
                 <p className="text-muted-foreground leading-relaxed font-light text-sm">
-                  Harness AI to automate support, integrate smart tools, and build custom workflows that save time and
-                  scale your business.
+                  Scroll-stopping ad visuals and copy for Facebook and Instagram. Built to convert cold audiences into paying customers.
                 </p>
               </CardContent>
             </Card>
@@ -232,15 +231,209 @@ export default function Home() {
             <Card className="border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg rounded-3xl bg-card">
               <CardContent className="pt-10 pb-10 px-8 space-y-4">
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                  <TrendingUp className="w-6 h-6 text-primary" />
+                  <Megaphone className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-serif font-semibold text-foreground">Digital Marketing & SEO</h3>
+                <h3 className="text-xl font-serif font-semibold text-foreground">Meta Ads Management</h3>
                 <p className="text-muted-foreground leading-relaxed font-light text-sm">
-                  Boost visibility and grow your brand with data-driven SEO, content marketing, and social media
-                  strategies that convert.
+                  We run your Facebook and Instagram ad campaigns end to end. Strategy, creative, launch, and ongoing optimization.
                 </p>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" className="py-32 px-6 bg-background">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-20">
+            <p className="text-sm uppercase tracking-widest text-muted-foreground mb-6 font-medium">Transparent Pricing</p>
+            <h2 className="text-5xl md:text-6xl font-serif font-semibold mb-6 text-foreground tracking-tight">
+              Simple, Flat Rates
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto font-light">
+              No retainers with hidden fees. No surprises. Pick what your business needs.
+            </p>
+          </div>
+
+          <div className="mb-16">
+            <p className="text-sm uppercase tracking-widest text-muted-foreground mb-8 font-medium text-center">Websites</p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <Card className="border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg rounded-3xl bg-card">
+                <CardContent className="pt-10 pb-10 px-8 space-y-6">
+                  <div>
+                    <h3 className="text-xl font-serif font-semibold text-foreground mb-1">Starter</h3>
+                    <p className="text-4xl font-serif font-semibold text-primary">$350</p>
+                    <p className="text-muted-foreground text-sm font-light mt-1">One-time</p>
+                  </div>
+                  <ul className="space-y-3">
+                    {["Up to 5 pages", "Mobile-first design", "Contact form", "1 round of revisions", "Vercel deploy"].map(f => (
+                      <li key={f} className="flex items-center gap-3 text-sm text-muted-foreground font-light">
+                        <Check className="w-4 h-4 text-primary flex-shrink-0" />{f}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
+                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                  </Button>
+                </CardContent>
+              </Card>
+
+              <Card className="border-2 border-primary transition-all duration-300 hover:shadow-xl rounded-3xl bg-card relative">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2">
+                  <span className="bg-primary text-primary-foreground text-xs font-medium px-4 py-1.5 rounded-full">Most Popular</span>
+                </div>
+                <CardContent className="pt-10 pb-10 px-8 space-y-6">
+                  <div>
+                    <h3 className="text-xl font-serif font-semibold text-foreground mb-1">Growth</h3>
+                    <p className="text-4xl font-serif font-semibold text-primary">$650</p>
+                    <p className="text-muted-foreground text-sm font-light mt-1">One-time</p>
+                  </div>
+                  <ul className="space-y-3">
+                    {["Up to 10 pages", "Custom UX/UI design", "SEO setup", "2 rounds of revisions", "Blog or booking ready"].map(f => (
+                      <li key={f} className="flex items-center gap-3 text-sm text-muted-foreground font-light">
+                        <Check className="w-4 h-4 text-primary flex-shrink-0" />{f}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
+                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                  </Button>
+                </CardContent>
+              </Card>
+
+              <Card className="border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg rounded-3xl bg-card">
+                <CardContent className="pt-10 pb-10 px-8 space-y-6">
+                  <div>
+                    <h3 className="text-xl font-serif font-semibold text-foreground mb-1">Monthly Retainer</h3>
+                    <p className="text-4xl font-serif font-semibold text-primary">$200<span className="text-lg text-muted-foreground font-light">/mo</span></p>
+                    <p className="text-muted-foreground text-sm font-light mt-1">Ongoing support</p>
+                  </div>
+                  <ul className="space-y-3">
+                    {["Site updates & changes", "Performance monitoring", "Security & backups", "Priority response", "Monthly report"].map(f => (
+                      <li key={f} className="flex items-center gap-3 text-sm text-muted-foreground font-light">
+                        <Check className="w-4 h-4 text-primary flex-shrink-0" />{f}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
+                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                  </Button>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+
+          <div className="mb-16">
+            <p className="text-sm uppercase tracking-widest text-muted-foreground mb-8 font-medium text-center">Meta Ads</p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <Card className="border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg rounded-3xl bg-card">
+                <CardContent className="pt-10 pb-10 px-8 space-y-6">
+                  <div>
+                    <h3 className="text-xl font-serif font-semibold text-foreground mb-1">Ad Creative Pack</h3>
+                    <p className="text-4xl font-serif font-semibold text-primary">$300</p>
+                    <p className="text-muted-foreground text-sm font-light mt-1">One-time</p>
+                  </div>
+                  <ul className="space-y-3">
+                    {["3 ad creatives", "3 headline variations", "3 primary text variants", "Facebook & Instagram sizes", "Ready to launch"].map(f => (
+                      <li key={f} className="flex items-center gap-3 text-sm text-muted-foreground font-light">
+                        <Check className="w-4 h-4 text-primary flex-shrink-0" />{f}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
+                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                  </Button>
+                </CardContent>
+              </Card>
+
+              <Card className="border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg rounded-3xl bg-card">
+                <CardContent className="pt-10 pb-10 px-8 space-y-6">
+                  <div>
+                    <h3 className="text-xl font-serif font-semibold text-foreground mb-1">Ad Launch</h3>
+                    <p className="text-4xl font-serif font-semibold text-primary">$500</p>
+                    <p className="text-muted-foreground text-sm font-light mt-1">One-time</p>
+                  </div>
+                  <ul className="space-y-3">
+                    {["Campaign strategy", "Audience setup", "Creative + copy", "Campaign launch", "2-week check-in"].map(f => (
+                      <li key={f} className="flex items-center gap-3 text-sm text-muted-foreground font-light">
+                        <Check className="w-4 h-4 text-primary flex-shrink-0" />{f}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
+                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                  </Button>
+                </CardContent>
+              </Card>
+
+              <Card className="border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg rounded-3xl bg-card">
+                <CardContent className="pt-10 pb-10 px-8 space-y-6">
+                  <div>
+                    <h3 className="text-xl font-serif font-semibold text-foreground mb-1">Ad Management</h3>
+                    <p className="text-4xl font-serif font-semibold text-primary">$350<span className="text-lg text-muted-foreground font-light">/mo</span></p>
+                    <p className="text-muted-foreground text-sm font-light mt-1">Ongoing management</p>
+                  </div>
+                  <ul className="space-y-3">
+                    {["Weekly optimization", "New creative monthly", "Audience testing", "Budget management", "Monthly performance report"].map(f => (
+                      <li key={f} className="flex items-center gap-3 text-sm text-muted-foreground font-light">
+                        <Check className="w-4 h-4 text-primary flex-shrink-0" />{f}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
+                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                  </Button>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+
+          <div>
+            <p className="text-sm uppercase tracking-widest text-muted-foreground mb-8 font-medium text-center">Bundles</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+              <Card className="border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg rounded-3xl bg-card">
+                <CardContent className="pt-10 pb-10 px-8 space-y-6">
+                  <div>
+                    <h3 className="text-xl font-serif font-semibold text-foreground mb-1">Starter + Ads</h3>
+                    <p className="text-4xl font-serif font-semibold text-primary">$600</p>
+                    <p className="text-muted-foreground text-sm font-light mt-1">Save $50</p>
+                  </div>
+                  <ul className="space-y-3">
+                    {["Starter website ($350 value)", "Ad Creative Pack ($300 value)", "Launch-ready package"].map(f => (
+                      <li key={f} className="flex items-center gap-3 text-sm text-muted-foreground font-light">
+                        <Check className="w-4 h-4 text-primary flex-shrink-0" />{f}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
+                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                  </Button>
+                </CardContent>
+              </Card>
+
+              <Card className="border-2 border-primary transition-all duration-300 hover:shadow-xl rounded-3xl bg-card relative">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2">
+                  <span className="bg-primary text-primary-foreground text-xs font-medium px-4 py-1.5 rounded-full">Best Value</span>
+                </div>
+                <CardContent className="pt-10 pb-10 px-8 space-y-6">
+                  <div>
+                    <h3 className="text-xl font-serif font-semibold text-foreground mb-1">Full Funnel</h3>
+                    <p className="text-4xl font-serif font-semibold text-primary">$1,000</p>
+                    <p className="text-muted-foreground text-sm font-light mt-1">Save $150</p>
+                  </div>
+                  <ul className="space-y-3">
+                    {["Growth website ($650 value)", "Ad Launch ($500 value)", "Full funnel from day one"].map(f => (
+                      <li key={f} className="flex items-center gap-3 text-sm text-muted-foreground font-light">
+                        <Check className="w-4 h-4 text-primary flex-shrink-0" />{f}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
+                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                  </Button>
+                </CardContent>
+              </Card>
+            </div>
           </div>
         </div>
       </section>
@@ -387,7 +580,7 @@ export default function Home() {
           </div>
           <div className="text-center">
             <p className="text-muted-foreground text-sm font-light">
-              Copyright © 2025 21 Connect Digital. All rights reserved.
+              Copyright © 2026 21 Connect Digital. All rights reserved.
             </p>
           </div>
         </div>
