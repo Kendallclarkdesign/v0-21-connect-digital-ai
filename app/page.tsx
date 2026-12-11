@@ -273,7 +273,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href="https://www.paypal.com/ncp/payment/EDAZ4H2MDH28G" target="_blank" rel="noopener noreferrer">Pay Deposit — $175</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -296,7 +296,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href="https://www.paypal.com/ncp/payment/VT9GUWFNRTMZQ" target="_blank" rel="noopener noreferrer">Pay Deposit — $325</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -316,7 +316,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href="https://www.paypal.com/ncp/payment/X6M2KBMRBA5C4" target="_blank" rel="noopener noreferrer">Pay Now — $200</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -341,7 +341,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href="https://www.paypal.com/ncp/payment/YXQG4AT68MR68" target="_blank" rel="noopener noreferrer">Pay Deposit — $150</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -361,7 +361,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href="https://www.paypal.com/ncp/payment/TVNME2GK2VZR2" target="_blank" rel="noopener noreferrer">Pay Deposit — $250</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -429,7 +429,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href="https://www.paypal.com/ncp/payment/J47LHVBNED3AN" target="_blank" rel="noopener noreferrer">Pay Deposit — $500</a>
                   </Button>
                 </CardContent>
               </Card>
