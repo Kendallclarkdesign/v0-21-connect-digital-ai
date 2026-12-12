@@ -273,7 +273,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://www.paypal.com/ncp/payment/EDAZ4H2MDH28G" target="_blank" rel="noopener noreferrer">Pay Deposit — $175</a>
+                    <a href="https://buy.stripe.com/bjecN4bpybk33343EWawo00" target="_blank" rel="noopener noreferrer">Pay Now — $350</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -296,7 +296,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://www.paypal.com/ncp/payment/VT9GUWFNRTMZQ" target="_blank" rel="noopener noreferrer">Pay Deposit — $325</a>
+                    <a href="https://buy.stripe.com/6oucN4iOY87R5bcfnEawo1" target="_blank" rel="noopener noreferrer">Pay Now — $650</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -316,7 +316,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://www.paypal.com/ncp/payment/X6M2KBMRBA5C4" target="_blank" rel="noopener noreferrer">Pay Now — $200</a>
+                    <a href="https://buy.stripe.com/4gMeVceBK2Nx5bc5N4awo2" target="_blank" rel="noopener noreferrer">Subscribe — $200/mo</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -341,7 +341,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://www.paypal.com/ncp/payment/YXQG4AT68MR68" target="_blank" rel="noopener noreferrer">Pay Deposit — $150</a>
+                    <a href="https://buy.stripe.com/dRm00i51a2Nx4788ZgaWO3" target="_blank" rel="noopener noreferrer">Pay Now — $300</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -361,7 +361,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://www.paypal.com/ncp/payment/TVNME2GK2VZR2" target="_blank" rel="noopener noreferrer">Pay Deposit — $250</a>
+                    <a href="https://buy.stripe.com/eVqDR89hqGEn334fneaWO4" target="_blank" rel="noopener noreferrer">Pay Now — $500</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -381,7 +381,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href="https://buy.stripe.com/8x214m0KUafZ8no7Vcawo5" target="_blank" rel="noopener noreferrer">Subscribe — $350/mo</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -406,7 +406,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://calendly.com/21connectdigital/30min" target="_blank" rel="noopener noreferrer">Get Started</a>
+                    <a href="https://buy.stripe.com/00w5kC9hqfAjelM0skawo7" target="_blank" rel="noopener noreferrer">Pay Now — $600</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -429,7 +429,7 @@ export default function Home() {
                     ))}
                   </ul>
                   <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium">
-                    <a href="https://www.paypal.com/ncp/payment/J47LHVBNED3AN" target="_blank" rel="noopener noreferrer">Pay Deposit — $500</a>
+                    <a href="https://buy.stripe.com/cNievcfFO7RdHi1w0awo6" target="_blank" rel="noopener noreferrer">Pay Now — $1,000</a>
                   </Button>
                 </CardContent>
               </Card>
