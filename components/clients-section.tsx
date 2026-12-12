@@ -17,17 +17,17 @@ const clients = [
   },
   {
     number: "02",
-    name: "ClearBot",
-    location: "Remote / E-Commerce",
-    category: "Consumer Tech",
-    services: ["Shopify UX", "SEO", "Product Pages", "Content Strategy"],
+    name: "Nu-Fix Roofing",
+    location: "Southeast PA",
+    category: "Home Services / Roofing",
+    services: ["Meta Ads Setup", "Lead Gen Campaign", "Pixel Installation", "Ad Creative"],
     description:
-      "Full Shopify audit and implementation for a consumer tech brand. Executed SEO title and meta rewrites, compare-at pricing, product tagging, collection architecture, 5 blog articles, shipping and returns pages, and a competitor comparison page.",
-    outcome: "Complete e-commerce content and SEO overhaul.",
-    liveUrl: "https://clearbot.shop",
-    tags: ["Shopify", "SEO", "E-Commerce UX"],
-    color: "#4A9EFF",
-    bg: "from-[#0A1628] to-[#0A1628]",
+      "Meta Ads campaign build for a roofing contractor. Installed the Facebook Pixel across their site, restructured the ad account, and launched a lead-gen campaign targeting homeowners in Bucks, Montgomery, and Delaware County at $15/day. Built ad creative from real before-and-after project photos.",
+    outcome: "$1,500 seasonal roofing offer running on Meta — driving qualified inbound leads.",
+    liveUrl: null,
+    tags: ["Meta Ads", "Lead Gen", "Paid Social"],
+    color: "#E07B39",
+    bg: "from-[#1E0E05] to-[#120B07]",
   },
 ]
 
